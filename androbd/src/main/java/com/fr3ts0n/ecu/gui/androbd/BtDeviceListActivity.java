@@ -142,7 +142,7 @@ public class BtDeviceListActivity extends Activity
 
 	@SuppressLint("MissingPermission") // permission is checked before
 	protected void startDeviceScan() {
-		if(mBtAdapter != null && mBtAdapter.isEnabled())
+		if (BluetoothAdapterUtils.isAdapterEnabled(mBtAdapter))
 		{
 			// Get a set of currently paired devices
 			Set<BluetoothDevice> pairedDevices = mBtAdapter.getBondedDevices();
@@ -157,7 +157,9 @@ public class BtDeviceListActivity extends Activity
 	@SuppressLint("MissingPermission") // permission is checked before
 	protected void stopDeviceScan() {
 			// Cancel discovery because it's costly and we're about to connect
-			mBtAdapter.cancelDiscovery();
+			if (mBtAdapter != null) {
+				mBtAdapter.cancelDiscovery();
+			}
 	}
 
 	// The on-click listener for all devices in the ListViews

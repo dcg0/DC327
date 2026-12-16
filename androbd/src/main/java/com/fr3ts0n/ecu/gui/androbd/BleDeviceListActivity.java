@@ -34,8 +34,10 @@ public class BleDeviceListActivity
             ActivityCompat.requestPermissions(this, missingPermissions.toArray(new String[0]), 1);
             return;
         }
-        leScanner = mBtAdapter.getBluetoothLeScanner();
-        leScanner.startScan(scanCallback);
+        leScanner = BluetoothAdapterUtils.getAvailableBleScanner(mBtAdapter);
+        if (leScanner != null) {
+            leScanner.startScan(scanCallback);
+        }
     }
 
     @SuppressLint("MissingPermission") // permission is checked before

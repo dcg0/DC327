@@ -1,7 +1,7 @@
 
 <p align="center">
   <a href="https://github.com/dcg0/DC327/actions/workflows/security.yml"><img src="https://github.com/dcg0/DC327/actions/workflows/security.yml/badge.svg" alt="Security checks"></a>
-  <a href="https://github.com/dcg0/DC327/security"><img src="https://img.shields.io/badge/security-policy%20missing-red?logo=github" alt="Security policy missing"></a>
+  <a href="https://github.com/dcg0/DC327/security"><img src="https://img.shields.io/badge/security-policy%20available-brightgreen?logo=github" alt="Security policy available"></a>
 </p>
 
 <div align="center">
@@ -25,7 +25,7 @@
 **[⬇️ DC-ELM327-debug.apk](https://github.com/dcg0/DC-ELM327/releases/download/v2.7.10-debug/DC-ELM327-debug.apk)**
 
 - 📦 Tamaño: 6.19 MB
-- 📱 Android 9.0 o superior
+- 📱 Android 4.2 (API 17) o superior
 - ✅ Firmada para pruebas
 - 🔗 [Ver en Publicaciones / Releases](https://github.com/dcg0/DC-ELM327/releases/latest)
 
@@ -62,9 +62,9 @@
 
 ## 📱 Requisitos
 
-- Android 9.0 o superior
+- Android 4.2 (API 17) o superior
 - Adaptador ELM327 compatible (Bluetooth recomendado)
-- Permisos de Bluetooth y Ubicación habilitados
+- Permiso de Dispositivos cercanos en Android 12+; permiso de Ubicación para escanear en Android 6–11
 
 ## 🔧 Instalación
 
