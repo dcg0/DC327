@@ -134,3 +134,4 @@ La portada nocturna representa la versión principal de **DC-ELM327** y se utili
 - [Repositorio público DC327](https://github.com/dcg0/DC327)
 - [Página web DC-carECU](https://dcg0.github.io/DC-carECU/)
 - [Repositorio DC-carECU](https://github.com/dcg0/DC-carECU)
+> **Nota:** el `.gitignore` de este repositorio sigue el estándar universal de DC-LAB, adaptado a este proyecto conservando sus reglas específicas.
