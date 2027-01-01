@@ -22,6 +22,15 @@
 
 ## ⬇️ Descargar APK — Última Versión
 
+### 📥 DC327 v2.7.10 (entrega propia)
+**[⬇️ DC327-v2.7.10-debug.apk](https://github.com/dcg0/DC327/releases/download/v2.7.10/DC327-v2.7.10-debug.apk)**
+
+- 📦 Tamaño: 7.944.224 bytes
+- 📱 Android 4.2 (API 17) o superior
+- ✅ Firmada para pruebas (clave de depuración, Android CI desde `main`)
+- 🔗 [Release v2.7.10](https://github.com/dcg0/DC327/releases/tag/v2.7.10)
+- SHA-256: `3758e2b7d66d74110d14d758cacc65cc6a86a2718032c25bc904875e7d8b2b6f`
+
 ### 📥 v2.7.10-debug
 **[⬇️ DC-ELM327-debug.apk](https://github.com/dcg0/DC-ELM327/releases/download/v2.7.10-debug/DC-ELM327-debug.apk)**
 
@@ -126,6 +135,7 @@ La portada nocturna representa la versión principal de **DC-ELM327** y se utili
 
 | # | Proyecto | APK | Enlace |
 |---:|---|---|---|
+| 0 | DC327 v2.7.10 (propio) | `DC327-v2.7.10-debug.apk` | [Descargar](https://github.com/dcg0/DC327/releases/download/v2.7.10/DC327-v2.7.10-debug.apk) |
 | 1 | DC-ELM327 Debug | `DC-ELM327-debug.apk` | [Descargar](https://github.com/dcg0/DC-ELM327/releases/download/v2.7.10-debug/DC-ELM327-debug.apk) |
 | 2 | DC-ELM327 HC | `app-release.apk` | [Descargar](https://github.com/dcg0/DC-elm327HC/releases/download/v0.1.0/app-release.apk) |
 | 3 | DCecuelm327 Debug | `androbd-debug.apk` | [Descargar](https://github.com/dcg0/DCecuelm327/releases/download/build-1/androbd-debug.apk) |
