@@ -1,5 +1,6 @@
 
 <p align="center">
+  <a href="https://github.com/dcg0/DC327/actions/workflows/android.yml"><img src="https://github.com/dcg0/DC327/actions/workflows/android.yml/badge.svg" alt="Android CI"></a>
   <a href="https://github.com/dcg0/DC327/actions/workflows/security.yml"><img src="https://github.com/dcg0/DC327/actions/workflows/security.yml/badge.svg" alt="Security checks"></a>
   <a href="https://github.com/dcg0/DC327/security"><img src="https://img.shields.io/badge/security-policy%20available-brightgreen?logo=github" alt="Security policy available"></a>
 </p>
@@ -24,7 +25,7 @@
 ### 📥 v2.7.10-debug
 **[⬇️ DC-ELM327-debug.apk](https://github.com/dcg0/DC-ELM327/releases/download/v2.7.10-debug/DC-ELM327-debug.apk)**
 
-- 📦 Tamaño: 6.19 MB
+- 📦 Tamaño: 6.541.846 bytes
 - 📱 Android 4.2 (API 17) o superior
 - ✅ Firmada para pruebas
 - 🔗 [Ver en Publicaciones / Releases](https://github.com/dcg0/DC-ELM327/releases/latest)
